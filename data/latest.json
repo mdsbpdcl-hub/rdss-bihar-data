@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T00:11:00.391Z",
+ "fetched_at": "2026-12-09T12:55:05.177Z",
  "source": "https://rdss.powermin.gov.in/dashboard",
  "progress": {
   "cm": {
@@ -29,24 +29,24 @@
      "id": 3,
      "sanctioned": 287446,
      "awarded": 287446,
-     "done": 106387,
-     "pct": 37.01
+     "done": 107857,
+     "pct": 37.52
     },
     {
      "name": "Assam",
      "id": 4,
      "sanctioned": 6364798,
      "awarded": 6460098,
-     "done": 5935355,
-     "pct": 93.25
+     "done": 5953033,
+     "pct": 93.53
     },
     {
      "name": "Bihar",
      "id": 5,
      "sanctioned": 2350000,
      "awarded": 2350000,
-     "done": 2166954,
-     "pct": 92.21
+     "done": 2168978,
+     "pct": 92.3
     },
     {
      "name": "Chhattisgarh",
@@ -93,16 +93,16 @@
      "id": 14,
      "sanctioned": 1407045,
      "awarded": 1407046,
-     "done": 1227838,
-     "pct": 87.26
+     "done": 1231597,
+     "pct": 87.53
     },
     {
      "name": "Jharkhand",
      "id": 8,
      "sanctioned": 1341306,
      "awarded": 1341306,
-     "done": 858758,
-     "pct": 64.02
+     "done": 866959,
+     "pct": 64.64
     },
     {
      "name": "Karnataka",
@@ -133,8 +133,8 @@
      "id": 20,
      "sanctioned": 23564747,
      "awarded": 24808656,
-     "done": 14734833,
-     "pct": 62.53
+     "done": 14891372,
+     "pct": 63.19
     },
     {
      "name": "Manipur",
@@ -189,8 +189,8 @@
      "id": 28,
      "sanctioned": 14274956,
      "awarded": 14280085,
-     "done": 5577965,
-     "pct": 39.08
+     "done": 5594462,
+     "pct": 39.19
     },
     {
      "name": "Sikkim",
@@ -213,8 +213,8 @@
      "id": 33,
      "sanctioned": 447489,
      "awarded": 447489,
-     "done": 333061,
-     "pct": 74.43
+     "done": 333367,
+     "pct": 74.5
     },
     {
      "name": "Uttar Pradesh",
@@ -237,8 +237,8 @@
      "id": 36,
      "sanctioned": 18717969,
      "awarded": 3714273,
-     "done": 653291,
-     "pct": 3.49
+     "done": 654429,
+     "pct": 3.5
     }
    ],
    "india": {
@@ -246,8 +246,8 @@
     "id": 999999999,
     "sanctioned": 197568000,
     "awarded": 123566451,
-    "done": 63126307,
-    "pct": 31.95
+    "done": 63333919,
+    "pct": 32.06
    },
    "bihar_discoms": [
     {
@@ -255,16 +255,16 @@
      "id": 52,
      "sanctioned": 1030000,
      "awarded": 1030000,
-     "done": 929278,
-     "pct": 90.22
+     "done": 930283,
+     "pct": 90.32
     },
     {
      "name": "SBPDCL",
      "id": 53,
      "sanctioned": 1320000,
      "awarded": 1320000,
-     "done": 1237676,
-     "pct": 93.76
+     "done": 1238695,
+     "pct": 93.84
     }
    ]
   },
@@ -295,8 +295,8 @@
      "id": 3,
      "sanctioned": 10116,
      "awarded": 10116,
-     "done": 1504,
-     "pct": 14.87
+     "done": 1562,
+     "pct": 15.44
     },
     {
      "name": "Assam",
@@ -367,16 +367,16 @@
      "id": 14,
      "sanctioned": 88037,
      "awarded": 82196,
-     "done": 42409,
-     "pct": 48.17
+     "done": 42507,
+     "pct": 48.28
     },
     {
      "name": "Jharkhand",
      "id": 8,
      "sanctioned": 19512,
      "awarded": 19512,
-     "done": 2035,
-     "pct": 10.43
+     "done": 2104,
+     "pct": 10.78
     },
     {
      "name": "Kerala",
@@ -399,8 +399,8 @@
      "id": 20,
      "sanctioned": 410905,
      "awarded": 435205,
-     "done": 379203,
-     "pct": 92.28
+     "done": 380413,
+     "pct": 92.58
     },
     {
      "name": "Manipur",
@@ -447,15 +447,15 @@
      "id": 27,
      "sanctioned": 184044,
      "awarded": 184044,
-     "done": 35093,
-     "pct": 19.07
+     "done": 36238,
+     "pct": 19.69
     },
     {
      "name": "Rajasthan",
      "id": 28,
      "sanctioned": 434608,
      "awarded": 434608,
-     "done": 55106,
+     "done": 55128,
      "pct": 12.68
     },
     {
@@ -512,8 +512,8 @@
     "id": 999999999,
     "sanctioned": 5337087,
     "awarded": 4889425,
-    "done": 2213227,
-    "pct": 41.47
+    "done": 2215829,
+    "pct": 41.52
    },
    "bihar_discoms": [
     {
@@ -657,8 +657,8 @@
      "id": 20,
      "sanctioned": 28108,
      "awarded": 28108,
-     "done": 33718,
-     "pct": 119.96
+     "done": 33771,
+     "pct": 120.15
     },
     {
      "name": "Manipur",
@@ -770,8 +770,8 @@
     "id": 999999999,
     "sanctioned": 211980,
     "awarded": 184487,
-    "done": 182490,
-    "pct": 86.09
+    "done": 182543,
+    "pct": 86.11
    },
    "bihar_discoms": [
     {
@@ -962,10 +962,10 @@
     {
      "name": "Arunachal Pradesh",
      "id": 3,
-     "sanctioned": 4899.04,
-     "awarded": 4897.59,
-     "done": 1093.13,
-     "pct": 22.31
+     "sanctioned": 4899.03,
+     "awarded": 4897.58,
+     "done": 1097.25,
+     "pct": 22.4
     },
     {
      "name": "Assam",
@@ -1004,8 +1004,8 @@
      "id": 11,
      "sanctioned": 28832,
      "awarded": 25004.56,
-     "done": 7946.98,
-     "pct": 27.56
+     "done": 8081.77,
+     "pct": 28.03
     },
     {
      "name": "Haryana",
@@ -1028,7 +1028,7 @@
      "id": 14,
      "sanctioned": 31190.34,
      "awarded": 28482.88,
-     "done": 15840.92,
+     "done": 15840.91,
      "pct": 50.79
     },
     {
@@ -1036,8 +1036,8 @@
      "id": 8,
      "sanctioned": 32955,
      "awarded": 32955,
-     "done": 25731.29,
-     "pct": 78.08
+     "done": 25751.1,
+     "pct": 78.14
     },
     {
      "name": "Karnataka",
@@ -1068,22 +1068,22 @@
      "id": 19,
      "sanctioned": 39743.09,
      "awarded": 39271.76,
-     "done": 30352.63,
-     "pct": 76.37
+     "done": 30620.19,
+     "pct": 77.05
     },
     {
      "name": "Maharashtra",
      "id": 20,
-     "sanctioned": 53805.98,
+     "sanctioned": 53805.97,
      "awarded": 52847.09,
-     "done": 41676.62,
-     "pct": 77.46
+     "done": 41573.28,
+     "pct": 77.27
     },
     {
      "name": "Manipur",
      "id": 21,
-     "sanctioned": 3912.77,
-     "awarded": 3912.77,
+     "sanctioned": 3912.78,
+     "awarded": 3912.78,
      "done": 741.37,
      "pct": 18.95
     },
@@ -1092,7 +1092,7 @@
      "id": 22,
      "sanctioned": 6283.36,
      "awarded": 3622.86,
-     "done": 1858.1,
+     "done": 1858.09,
      "pct": 29.57
     },
     {
@@ -1106,8 +1106,8 @@
     {
      "name": "Nagaland",
      "id": 24,
-     "sanctioned": 1468.88,
-     "awarded": 1468.88,
+     "sanctioned": 1468.89,
+     "awarded": 1468.89,
      "done": 395.8,
      "pct": 26.95
     },
@@ -1122,10 +1122,10 @@
     {
      "name": "Punjab",
      "id": 27,
-     "sanctioned": 7988.61,
+     "sanctioned": 7988.62,
      "awarded": 6514.27,
-     "done": 418.21,
-     "pct": 5.24
+     "done": 577.2,
+     "pct": 7.23
     },
     {
      "name": "Rajasthan",
@@ -1138,18 +1138,18 @@
     {
      "name": "Sikkim",
      "id": 29,
-     "sanctioned": 1159.14,
-     "awarded": 1159.14,
+     "sanctioned": 1159.15,
+     "awarded": 1159.15,
      "done": 395.07,
      "pct": 34.08
     },
     {
      "name": "Tamil Nadu",
      "id": 30,
-     "sanctioned": 19577.46,
+     "sanctioned": 19577.45,
      "awarded": 19577.49,
-     "done": 500.91,
-     "pct": 2.56
+     "done": 502.16,
+     "pct": 2.57
     },
     {
      "name": "Tripura",
@@ -1170,10 +1170,10 @@
     {
      "name": "Uttarakhand",
      "id": 34,
-     "sanctioned": 9207.37,
+     "sanctioned": 9207.36,
      "awarded": 9173.82,
-     "done": 4226.97,
-     "pct": 45.91
+     "done": 4230.58,
+     "pct": 45.95
     },
     {
      "name": "West Bengal",
@@ -1189,14 +1189,14 @@
     "id": 999999999,
     "sanctioned": 923099.19,
     "awarded": 858297.25,
-    "done": 561651.25,
-    "pct": 60.84
+    "done": 562138.05,
+    "pct": 60.9
    },
    "bihar_discoms": [
     {
      "name": "NBPDCL",
      "id": 52,
-     "sanctioned": 34735.42,
+     "sanctioned": 34735.43,
      "awarded": 34732.73,
      "done": 37967.76,
      "pct": 109.31
@@ -1204,8 +1204,8 @@
     {
      "name": "SBPDCL",
      "id": 53,
-     "sanctioned": 36127.55,
-     "awarded": 36127.69,
+     "sanctioned": 36127.56,
+     "awarded": 36127.7,
      "done": 38696.57,
      "pct": 107.11
     }
@@ -1238,7 +1238,7 @@
      "id": 3,
      "sanctioned": 3542,
      "awarded": 3538.6,
-     "done": 798.79,
+     "done": 798.8,
      "pct": 22.55
     },
     {
@@ -1276,8 +1276,8 @@
     {
      "name": "Goa",
      "id": 10,
-     "sanctioned": 160.6,
-     "awarded": 160.6,
+     "sanctioned": 160.59,
+     "awarded": 160.59,
      "done": 69.15,
      "pct": 43.06
     },
@@ -1286,14 +1286,14 @@
      "id": 11,
      "sanctioned": 26125.02,
      "awarded": 23818.86,
-     "done": 18942.96,
-     "pct": 72.51
+     "done": 19006.5,
+     "pct": 72.75
     },
     {
      "name": "Haryana",
      "id": 12,
      "sanctioned": 16611.93,
-     "awarded": 16833.18,
+     "awarded": 16749.23,
      "done": 7807.97,
      "pct": 47
     },
@@ -1310,7 +1310,7 @@
      "id": 14,
      "sanctioned": 9645.62,
      "awarded": 8831.74,
-     "done": 2478.57,
+     "done": 2478.58,
      "pct": 25.7
     },
     {
@@ -1350,8 +1350,8 @@
      "id": 19,
      "sanctioned": 71229.25,
      "awarded": 69169.23,
-     "done": 40793.12,
-     "pct": 57.27
+     "done": 40761.71,
+     "pct": 57.23
     },
     {
      "name": "Maharashtra",
@@ -1374,7 +1374,7 @@
      "id": 22,
      "sanctioned": 5169.88,
      "awarded": 4399.02,
-     "done": 409.99,
+     "done": 410,
      "pct": 7.93
     },
     {
@@ -1404,10 +1404,10 @@
     {
      "name": "Punjab",
      "id": 27,
-     "sanctioned": 20913.9,
+     "sanctioned": 20913.91,
      "awarded": 17233.41,
-     "done": 1359.09,
-     "pct": 6.5
+     "done": 1454.94,
+     "pct": 6.96
     },
     {
      "name": "Rajasthan",
@@ -1430,13 +1430,13 @@
      "id": 30,
      "sanctioned": 46179.26,
      "awarded": 46179.22,
-     "done": 2479.84,
-     "pct": 5.37
+     "done": 2500.24,
+     "pct": 5.41
     },
     {
      "name": "Tripura",
      "id": 33,
-     "sanctioned": 1300.24,
+     "sanctioned": 1300.23,
      "awarded": 1130.03,
      "done": 832.77,
      "pct": 64.05
@@ -1446,15 +1446,15 @@
      "id": 35,
      "sanctioned": 91150.05,
      "awarded": 88454,
-     "done": 69634.5,
-     "pct": 76.4
+     "done": 69706.72,
+     "pct": 76.47
     },
     {
      "name": "Uttarakhand",
      "id": 34,
-     "sanctioned": 6569,
+     "sanctioned": 6569.01,
      "awarded": 6552.89,
-     "done": 3006.04,
+     "done": 3006.01,
      "pct": 45.76
     },
     {
@@ -1470,23 +1470,23 @@
     "name": "Total",
     "id": 999999999,
     "sanctioned": 806409.12,
-    "awarded": 763572.53,
-    "done": 323561.66,
-    "pct": 40.12
+    "awarded": 763488.59,
+    "done": 323782.23,
+    "pct": 40.15
    },
    "bihar_discoms": [
     {
      "name": "NBPDCL",
      "id": 52,
      "sanctioned": 23634.87,
-     "awarded": 23783.69,
+     "awarded": 23783.7,
      "done": 16518.68,
      "pct": 69.89
     },
     {
      "name": "SBPDCL",
      "id": 53,
-     "sanctioned": 20117.57,
+     "sanctioned": 20117.58,
      "awarded": 20149.28,
      "done": 15787.81,
      "pct": 78.48
@@ -1560,8 +1560,8 @@
      "id": 11,
      "sanctioned": 31555,
      "awarded": 29040,
-     "done": 14122,
-     "pct": 44.75
+     "done": 14345,
+     "pct": 45.46
     },
     {
      "name": "Haryana",
@@ -1592,8 +1592,8 @@
      "id": 8,
      "sanctioned": 5395,
      "awarded": 5395,
-     "done": 4722,
-     "pct": 87.53
+     "done": 4721,
+     "pct": 87.51
     },
     {
      "name": "Karnataka",
@@ -1680,8 +1680,8 @@
      "id": 27,
      "sanctioned": 18190,
      "awarded": 17678,
-     "done": 3555,
-     "pct": 19.55
+     "done": 3558,
+     "pct": 19.56
     },
     {
      "name": "Rajasthan",
@@ -1704,8 +1704,8 @@
      "id": 30,
      "sanctioned": 120331,
      "awarded": 120331,
-     "done": 9070,
-     "pct": 7.54
+     "done": 9137,
+     "pct": 7.59
     },
     {
      "name": "Tripura",
@@ -1720,8 +1720,8 @@
      "id": 35,
      "sanctioned": 27840,
      "awarded": 19393,
-     "done": 10473,
-     "pct": 37.62
+     "done": 10513,
+     "pct": 37.76
     },
     {
      "name": "Uttarakhand",
@@ -1745,8 +1745,8 @@
     "id": 999999999,
     "sanctioned": 591825.96,
     "awarded": 557449.85,
-    "done": 233013.25,
-    "pct": 39.37
+    "done": 233345.25,
+    "pct": 39.43
    },
    "bihar_discoms": [
     {
@@ -1809,7 +1809,7 @@
      "name": "Haryana",
      "id": 12,
      "sanctioned": 157,
-     "awarded": 144,
+     "awarded": 146,
      "done": 71,
      "pct": 45.22
     },
@@ -1914,7 +1914,7 @@
     "name": "Total",
     "id": 999999999,
     "sanctioned": 3990,
-    "awarded": 3901,
+    "awarded": 3903,
     "done": 1323,
     "pct": 33.16
    },
@@ -1963,7 +1963,7 @@
      "sanctioned": null,
      "awarded": null,
      "done": null,
-     "pct": 36.27
+     "pct": 36.78
     },
     {
      "name": "Assam",
@@ -1971,7 +1971,7 @@
      "sanctioned": null,
      "awarded": null,
      "done": null,
-     "pct": 93.05
+     "pct": 93.33
     },
     {
      "name": "Bihar",
@@ -1979,7 +1979,7 @@
      "sanctioned": null,
      "awarded": null,
      "done": null,
-     "pct": 91.23
+     "pct": 91.31
     },
     {
      "name": "Chhattisgarh",
@@ -2035,7 +2035,7 @@
      "sanctioned": null,
      "awarded": null,
      "done": null,
-     "pct": 84.91
+     "pct": 85.17
     },
     {
      "name": "Jharkhand",
@@ -2043,7 +2043,7 @@
      "sanctioned": null,
      "awarded": null,
      "done": null,
-     "pct": 63.26
+     "pct": 63.87
     },
     {
      "name": "Karnataka",
@@ -2075,7 +2075,7 @@
      "sanctioned": null,
      "awarded": null,
      "done": null,
-     "pct": 63.1
+     "pct": 63.76
     },
     {
      "name": "Manipur",
@@ -2123,7 +2123,7 @@
      "sanctioned": null,
      "awarded": null,
      "done": null,
-     "pct": 0.53
+     "pct": 0.54
     },
     {
      "name": "Rajasthan",
@@ -2131,7 +2131,7 @@
      "sanctioned": null,
      "awarded": null,
      "done": null,
-     "pct": 38.35
+     "pct": 38.46
     },
     {
      "name": "Sikkim",
@@ -2155,7 +2155,7 @@
      "sanctioned": null,
      "awarded": null,
      "done": null,
-     "pct": 74.21
+     "pct": 74.27
     },
     {
      "name": "Uttar Pradesh",
@@ -2179,7 +2179,7 @@
      "sanctioned": null,
      "awarded": null,
      "done": null,
-     "pct": 4.06
+     "pct": 4.07
     }
    ],
    "bihar_discoms": [
@@ -2189,7 +2189,7 @@
      "sanctioned": null,
      "awarded": null,
      "done": null,
-     "pct": 88.35
+     "pct": 88.44
     },
     {
      "name": "SBPDCL",
@@ -2197,7 +2197,7 @@
      "sanctioned": null,
      "awarded": null,
      "done": null,
-     "pct": 93.61
+     "pct": 93.68
     }
    ]
   },
@@ -2225,7 +2225,7 @@
      "sanctioned": null,
      "awarded": null,
      "done": null,
-     "pct": 41.87
+     "pct": 41.89
     },
     {
      "name": "Assam",
@@ -2273,7 +2273,7 @@
      "sanctioned": null,
      "awarded": null,
      "done": null,
-     "pct": 56.06
+     "pct": 56.14
     },
     {
      "name": "Haryana",
@@ -2305,7 +2305,7 @@
      "sanctioned": null,
      "awarded": null,
      "done": null,
-     "pct": 66.4
+     "pct": 66.54
     },
     {
      "name": "Karnataka",
@@ -2337,7 +2337,7 @@
      "sanctioned": null,
      "awarded": null,
      "done": null,
-     "pct": 61.12
+     "pct": 61.23
     },
     {
      "name": "Maharashtra",
@@ -2393,11 +2393,11 @@
      "sanctioned": null,
      "awarded": null,
      "done": null,
-     "pct": 29.65
+     "pct": 30.14
     },
     {
      "name": "Rajasthan",
-     "id": null,
+     "id": 28,
      "sanctioned": null,
      "awarded": null,
      "done": null,
@@ -2417,7 +2417,7 @@
      "sanctioned": null,
      "awarded": null,
      "done": null,
-     "pct": 21.67
+     "pct": 21.71
     },
     {
      "name": "Telangana",
@@ -2441,7 +2441,7 @@
      "sanctioned": null,
      "awarded": null,
      "done": null,
-     "pct": 48.98
+     "pct": 49.15
     },
     {
      "name": "Uttarakhand",
@@ -2449,7 +2449,7 @@
      "sanctioned": null,
      "awarded": null,
      "done": null,
-     "pct": 40.69
+     "pct": 40.78
     },
     {
      "name": "West Bengal",
@@ -8201,131 +8201,131 @@
   }
  },
  "india_tiles": {
-  "sm_physical": 32.26,
+  "sm_physical": 32.36,
   "sm_financial": 14.23,
-  "lr_physical": 47.81,
+  "lr_physical": 47.85,
   "lr_financial": 44.87
  },
  "sources": {
   "annual:atc": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "annual:acs_arr": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "annual:payable": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "annual:receivable": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "tiles": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "progress:cm": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "progress:cm:bihar": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "progress:dm": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "progress:dm:bihar": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "progress:fm": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "progress:fm:bihar": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "progress:bm": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "progress:LT": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "progress:LT:bihar": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "progress:HT": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "progress:HT:bihar": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "progress:DTR": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "progress:DTR:bihar": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "progress:SUB": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "progress:SUB:bihar": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "physical:sm": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "physical:sm:bihar": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "physical:ls": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "physical:ls:bihar": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "funds:sanctioned_cost": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "funds:sanctioned_cost:bihar": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "funds:gbs_sanctioned": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "funds:gbs_sanctioned:bihar": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "funds:gbs_released": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   },
   "funds:gbs_released:bihar": {
    "ok": true,
-   "at": "2026-12-09T00:11:00.391Z"
+   "at": "2026-12-09T12:55:05.177Z"
   }
  },
  "errors": [],
