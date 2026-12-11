@@ -883,7 +883,7 @@ date,measure,entity,value,bihar_rank,of
 2026-12-11,DTR,Bihar,103.4,1,30
 2026-12-11,DTR,SBPDCL,104.08,,
 2026-12-11,DTR,NBPDCL,102.69,,
-2026-12-11,DTR,India,39.53,,
+2026-12-11,DTR,India,39.54,,
 2026-12-11,SUB,Bihar,20.36,8,17
 2026-12-11,SUB,SBPDCL,34.21,,
 2026-12-11,SUB,NBPDCL,8.79,,
@@ -895,7 +895,7 @@ date,measure,entity,value,bihar_rank,of
 2026-12-11,phys_ls,SBPDCL,59.76,,
 2026-12-11,phys_ls,NBPDCL,57.66,,
 2026-12-11,phys_sm,India,32.4,,
-2026-12-11,phys_ls,India,48.07,,
+2026-12-11,phys_ls,India,48.11,,
 2026-12-11,gbs_release_pct,Bihar,59.9,2,32
 2026-12-11,gbs_release_pct,India,39.4,,
 2026-12-11,gbs_released,Bihar,3978.49,,
