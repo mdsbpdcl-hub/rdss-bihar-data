@@ -24,11 +24,11 @@ progress,cm,state,Punjab,8784807,0,0,0
 progress,cm,state,Rajasthan,14274956,14280085,5594462,39.19
 progress,cm,state,Sikkim,144680,144680,115766,80.02
 progress,cm,state,Tamil Nadu,30000000,0,0,0
-progress,cm,state,Tripura,447489,447489,333903,74.62
+progress,cm,state,Tripura,447489,447489,334216,74.69
 progress,cm,state,Uttar Pradesh,26979055,26979055,10638629,39.43
 progress,cm,state,Uttarakhand,1587870,1587870,779975,49.12
 progress,cm,state,West Bengal,18717969,3714273,654429,3.5
-progress,cm,india,India,197568000,123566451,63402455,32.09
+progress,cm,india,India,197568000,123566451,63402768,32.09
 progress,cm,bihar_discom,NBPDCL,1030000,1030000,930283,90.32
 progress,cm,bihar_discom,SBPDCL,1320000,1320000,1238695,93.84
 progress,dm,state,Andaman and Nicobar Islands,1148,1105,0,0
@@ -56,11 +56,11 @@ progress,dm,state,Punjab,184044,184044,36238,19.69
 progress,dm,state,Rajasthan,434608,434608,55128,12.68
 progress,dm,state,Sikkim,3229,3229,1487,46.05
 progress,dm,state,Tamil Nadu,472500,0,0,0
-progress,dm,state,Tripura,14908,14160,9948,66.73
+progress,dm,state,Tripura,14908,14160,9952,66.76
 progress,dm,state,Uttar Pradesh,1516383,1526801,456447,30.1
 progress,dm,state,Uttarakhand,59212,59212,28836,48.7
 progress,dm,state,West Bengal,305419,305419,107894,35.33
-progress,dm,india,India,5337087,4889425,2219453,41.59
+progress,dm,india,India,5337087,4889425,2219457,41.59
 progress,dm,bihar_discom,NBPDCL,143683,135491,107392,74.74
 progress,dm,bihar_discom,SBPDCL,107043,107043,97975,91.53
 progress,fm,state,Andaman and Nicobar Islands,114,65,0,0
@@ -257,7 +257,7 @@ physical,sm,state,Punjab,,,,0.54
 physical,sm,state,Rajasthan,,,,38.46
 physical,sm,state,Sikkim,,,,79.25
 physical,sm,state,Tamil Nadu,,,,0.03
-physical,sm,state,Tripura,,,,74.39
+physical,sm,state,Tripura,,,,74.46
 physical,sm,state,Uttar Pradesh,,,,39
 physical,sm,state,Uttarakhand,,,,49.2
 physical,sm,state,West Bengal,,,,4.07

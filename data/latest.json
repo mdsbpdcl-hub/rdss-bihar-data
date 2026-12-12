@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T06:37:52.348Z",
+ "fetched_at": "2026-12-12T15:40:38.865Z",
  "source": "https://rdss.powermin.gov.in/dashboard",
  "progress": {
   "cm": {
@@ -213,8 +213,8 @@
      "id": 33,
      "sanctioned": 447489,
      "awarded": 447489,
-     "done": 333903,
-     "pct": 74.62
+     "done": 334216,
+     "pct": 74.69
     },
     {
      "name": "Uttar Pradesh",
@@ -246,7 +246,7 @@
     "id": 999999999,
     "sanctioned": 197568000,
     "awarded": 123566451,
-    "done": 63402455,
+    "done": 63402768,
     "pct": 32.09
    },
    "bihar_discoms": [
@@ -479,8 +479,8 @@
      "id": 33,
      "sanctioned": 14908,
      "awarded": 14160,
-     "done": 9948,
-     "pct": 66.73
+     "done": 9952,
+     "pct": 66.76
     },
     {
      "name": "Uttar Pradesh",
@@ -512,7 +512,7 @@
     "id": 999999999,
     "sanctioned": 5337087,
     "awarded": 4889425,
-    "done": 2219453,
+    "done": 2219457,
     "pct": 41.59
    },
    "bihar_discoms": [
@@ -2155,7 +2155,7 @@
      "sanctioned": null,
      "awarded": null,
      "done": null,
-     "pct": 74.39
+     "pct": 74.46
     },
     {
      "name": "Uttar Pradesh",
@@ -8209,123 +8209,123 @@
  "sources": {
   "annual:atc": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "annual:acs_arr": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "annual:payable": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "annual:receivable": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "tiles": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "progress:cm": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "progress:cm:bihar": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "progress:dm": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "progress:dm:bihar": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "progress:fm": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "progress:fm:bihar": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "progress:bm": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "progress:LT": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "progress:LT:bihar": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "progress:HT": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "progress:HT:bihar": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "progress:DTR": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "progress:DTR:bihar": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "progress:SUB": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "progress:SUB:bihar": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "physical:sm": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "physical:sm:bihar": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "physical:ls": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "physical:ls:bihar": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "funds:sanctioned_cost": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "funds:sanctioned_cost:bihar": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "funds:gbs_sanctioned": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "funds:gbs_sanctioned:bihar": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "funds:gbs_released": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   },
   "funds:gbs_released:bihar": {
    "ok": true,
-   "at": "2026-12-12T06:37:52.348Z"
+   "at": "2026-12-12T15:40:38.865Z"
   }
  },
  "errors": [],
