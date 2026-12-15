@@ -4,7 +4,7 @@ progress,cm,state,Andhra Pradesh,4385948,5671063,3558385,81.13
 progress,cm,state,Arunachal Pradesh,287446,287446,107857,37.52
 progress,cm,state,Assam,6364798,6460098,5953033,93.53
 progress,cm,state,Bihar,2350000,2350000,2168978,92.3
-progress,cm,state,Chhattisgarh,5962115,7070288,4479929,75.14
+progress,cm,state,Chhattisgarh,5962115,7070288,4495160,75.4
 progress,cm,state,Goa,741160,741160,43133,5.82
 progress,cm,state,Gujarat,16487100,16471994,6103608,37.02
 progress,cm,state,Haryana,2960768,0,0,0
@@ -16,19 +16,19 @@ progress,cm,state,Kerala,13289361,196340,183295,1.38
 progress,cm,state,Madhya Pradesh,12980102,5037575,4051150,31.21
 progress,cm,state,Maharashtra,23564747,24808656,14891372,63.19
 progress,cm,state,Manipur,154400,154400,76301,49.42
-progress,cm,state,Meghalaya,460000,460000,1347,0.29
+progress,cm,state,Meghalaya,460000,460000,1619,0.35
 progress,cm,state,Mizoram,289383,289383,85151,29.43
 progress,cm,state,Nagaland,317210,317210,62275,19.63
 progress,cm,state,Puducherry,403767,403767,236007,58.45
 progress,cm,state,Punjab,8784807,0,0,0
-progress,cm,state,Rajasthan,14274956,14280085,5632889,39.46
+progress,cm,state,Rajasthan,14274956,14280085,5657649,39.63
 progress,cm,state,Sikkim,144680,144680,116426,80.47
 progress,cm,state,Tamil Nadu,30000000,0,0,0
 progress,cm,state,Tripura,447489,447489,334789,74.82
 progress,cm,state,Uttar Pradesh,26979055,26979055,10672807,39.56
 progress,cm,state,Uttarakhand,1587870,1587870,779975,49.12
 progress,cm,state,West Bengal,18717969,3714273,654429,3.5
-progress,cm,india,India,197568000,123566451,63528568,32.16
+progress,cm,india,India,197568000,123566451,63568831,32.18
 progress,cm,bihar_discom,NBPDCL,1030000,1030000,930283,90.32
 progress,cm,bihar_discom,SBPDCL,1320000,1320000,1238695,93.84
 progress,dm,state,Andaman and Nicobar Islands,1148,1105,0,0
@@ -36,7 +36,7 @@ progress,dm,state,Andhra Pradesh,293140,293140,153613,52.4
 progress,dm,state,Arunachal Pradesh,10116,10116,1562,15.44
 progress,dm,state,Assam,77547,94907,59043,76.14
 progress,dm,state,Bihar,250726,242534,205367,81.91
-progress,dm,state,Chhattisgarh,210644,267001,150065,71.24
+progress,dm,state,Chhattisgarh,210644,267001,151404,71.88
 progress,dm,state,Delhi,766,0,0,0
 progress,dm,state,Goa,8369,8369,8200,97.98
 progress,dm,state,Gujarat,300487,316987,227298,75.64
@@ -53,14 +53,14 @@ progress,dm,state,Mizoram,2300,2300,1518,66
 progress,dm,state,Nagaland,6276,6276,1242,19.79
 progress,dm,state,Puducherry,3105,3105,123,3.96
 progress,dm,state,Punjab,184044,184044,36238,19.69
-progress,dm,state,Rajasthan,434608,434608,55144,12.69
+progress,dm,state,Rajasthan,434608,434608,55340,12.73
 progress,dm,state,Sikkim,3229,3229,1487,46.05
 progress,dm,state,Tamil Nadu,472500,0,0,0
 progress,dm,state,Tripura,14908,14160,9965,66.84
 progress,dm,state,Uttar Pradesh,1516383,1526801,459541,30.31
 progress,dm,state,Uttarakhand,59212,59212,28836,48.7
 progress,dm,state,West Bengal,305419,305419,107894,35.33
-progress,dm,india,India,5337087,4889425,2224210,41.67
+progress,dm,india,India,5337087,4889425,2225745,41.7
 progress,dm,bihar_discom,NBPDCL,143683,135491,107392,74.74
 progress,dm,bihar_discom,SBPDCL,107043,107043,97975,91.53
 progress,fm,state,Andaman and Nicobar Islands,114,65,0,0
@@ -114,12 +114,12 @@ progress,bm,india,India,8756,6362,366,4.18
 progress,LT,state,Andaman and Nicobar Islands,464,464,0,0
 progress,LT,state,Andhra Pradesh,36737.31,37362.64,14788.51,40.25
 progress,LT,state,Arunachal Pradesh,4899.03,4897.58,1126.43,22.99
-progress,LT,state,Assam,19420.64,19660.38,13789.87,71.01
-progress,LT,state,Bihar,70862.98,70860.42,76664.33,108.19
+progress,LT,state,Assam,19420.64,19660.37,13789.87,71.01
+progress,LT,state,Bihar,70862.99,70860.42,76664.33,108.19
 progress,LT,state,Chhattisgarh,62269.38,57708.56,35078.13,56.33
 progress,LT,state,Goa,252,252,252.2,100.08
-progress,LT,state,Gujarat,28832,25004.56,8090.88,28.06
-progress,LT,state,Haryana,17673.04,16350.98,8245.94,46.66
+progress,LT,state,Gujarat,28832,25004.56,8090.87,28.06
+progress,LT,state,Haryana,17673.04,16350.98,8301.83,46.97
 progress,LT,state,Himachal Pradesh,6829.11,6900.95,294.4,4.31
 progress,LT,state,Jammu and Kashmir,31190.34,28482.88,16154.92,51.79
 progress,LT,state,Jharkhand,32955,32955,25782.74,78.24
@@ -128,56 +128,56 @@ progress,LT,state,Kerala,11131.99,11117.51,2850.57,25.61
 progress,LT,state,Ladakh,1069.5,1069.5,374.3,35
 progress,LT,state,Madhya Pradesh,39743.09,39271.76,30620.19,77.05
 progress,LT,state,Maharashtra,53805.98,52847.1,41584.28,77.29
-progress,LT,state,Manipur,3912.77,3912.77,838.34,21.43
+progress,LT,state,Manipur,3912.78,3912.78,838.34,21.43
 progress,LT,state,Meghalaya,6283.37,3622.86,1858.09,29.57
 progress,LT,state,Mizoram,913.8,601.38,505.94,55.37
-progress,LT,state,Nagaland,1468.89,1468.89,395.44,26.92
+progress,LT,state,Nagaland,1468.88,1468.88,395.44,26.92
 progress,LT,state,Puducherry,245.84,255,24.1,9.81
 progress,LT,state,Punjab,7988.61,6514.27,577.2,7.23
 progress,LT,state,Rajasthan,129302.93,92070.34,31907.07,24.68
 progress,LT,state,Sikkim,1159.15,1159.15,395.07,34.08
-progress,LT,state,Tamil Nadu,19577.46,19577.5,518.01,2.65
+progress,LT,state,Tamil Nadu,19577.46,19577.49,518.01,2.65
 progress,LT,state,Tripura,9202.63,7619.41,7582.01,82.39
 progress,LT,state,Uttar Pradesh,182494.48,174054,146278.84,80.16
-progress,LT,state,Uttarakhand,9207.37,9173.82,4237.91,46.03
+progress,LT,state,Uttarakhand,9207.36,9173.82,4237.91,46.03
 progress,LT,state,West Bengal,132919.1,132919,92392.2,69.51
-progress,LT,india,India,923099.19,858297.25,563384.04,61.03
+progress,LT,india,India,923099.19,858297.25,563439.94,61.04
 progress,LT,bihar_discom,NBPDCL,34735.43,34732.73,37967.76,109.31
-progress,LT,bihar_discom,SBPDCL,36127.55,36127.69,38696.57,107.11
+progress,LT,bihar_discom,SBPDCL,36127.56,36127.7,38696.57,107.11
 progress,HT,state,Andaman and Nicobar Islands,513.5,513.5,0,0
 progress,HT,state,Andhra Pradesh,53484.92,54028.72,29523.96,55.2
 progress,HT,state,Arunachal Pradesh,3542,3538.6,898.17,25.36
 progress,HT,state,Assam,11740.52,15696.71,4328.22,36.87
-progress,HT,state,Bihar,43752.45,43932.98,32306.5,73.84
+progress,HT,state,Bihar,43752.46,43932.98,32306.5,73.84
 progress,HT,state,Chhattisgarh,22289.71,20844.65,16463.58,73.86
 progress,HT,state,Delhi,6.59,18.46,0,0
 progress,HT,state,Goa,160.59,160.59,69.15,43.06
 progress,HT,state,Gujarat,26125.02,23818.86,19006.5,72.75
-progress,HT,state,Haryana,16611.94,16761.08,7847.47,47.24
+progress,HT,state,Haryana,16611.94,16761.08,7928.16,47.73
 progress,HT,state,Himachal Pradesh,7440.57,7350.25,90.03,1.21
-progress,HT,state,Jammu and Kashmir,9645.62,8831.74,2483.58,25.75
+progress,HT,state,Jammu and Kashmir,9645.62,8831.74,2483.57,25.75
 progress,HT,state,Jharkhand,8553,8553,2908.89,34.01
-progress,HT,state,Karnataka,234.35,81.02,0,0
-progress,HT,state,Kerala,5406.03,5394.32,2280.09,42.18
+progress,HT,state,Karnataka,234.35,81.01,0,0
+progress,HT,state,Kerala,5406.03,5394.33,2280.09,42.18
 progress,HT,state,Ladakh,1472.48,1463.48,37.6,2.55
 progress,HT,state,Madhya Pradesh,71229.25,69169.23,40761.4,57.23
 progress,HT,state,Maharashtra,96964.92,95252.21,38503.94,39.71
 progress,HT,state,Manipur,1521.55,1521.55,107.92,7.09
-progress,HT,state,Meghalaya,5169.88,4399.02,410,7.93
+progress,HT,state,Meghalaya,5169.88,4399.03,410,7.93
 progress,HT,state,Mizoram,449.49,127.13,116.63,25.95
 progress,HT,state,Nagaland,2179.69,2179.69,586.55,26.91
 progress,HT,state,Puducherry,214.03,192.09,0,0
 progress,HT,state,Punjab,20913.9,17233.41,1454.94,6.96
 progress,HT,state,Rajasthan,242991.8,213218.41,46322.62,19.06
-progress,HT,state,Sikkim,1720.02,1720.02,211.48,12.3
-progress,HT,state,Tamil Nadu,46179.26,46179.22,2621.39,5.68
+progress,HT,state,Sikkim,1720.01,1720.01,211.48,12.3
+progress,HT,state,Tamil Nadu,46179.25,46179.22,2621.39,5.68
 progress,HT,state,Tripura,1300.24,1130.03,832.77,64.05
 progress,HT,state,Uttar Pradesh,91150.05,88454,69725.83,76.5
-progress,HT,state,Uttarakhand,6569.01,6552.89,3038.86,46.26
+progress,HT,state,Uttarakhand,6569,6552.89,3046.6,46.38
 progress,HT,state,West Bengal,6876.63,5183.45,1906.11,27.72
-progress,HT,india,India,806409.12,763500.44,324844.28,40.28
-progress,HT,bihar_discom,NBPDCL,23634.87,23783.69,16518.68,69.89
-progress,HT,bihar_discom,SBPDCL,20117.57,20149.28,15787.81,78.48
+progress,HT,india,India,806409.12,763500.44,324932.7,40.29
+progress,HT,bihar_discom,NBPDCL,23634.88,23783.7,16518.68,69.89
+progress,HT,bihar_discom,SBPDCL,20117.58,20149.28,15787.81,78.48
 progress,DTR,state,Andaman and Nicobar Islands,443,443,0,0
 progress,DTR,state,Andhra Pradesh,50866,57569,23039,45.29
 progress,DTR,state,Arunachal Pradesh,1906,1909,676,35.47
@@ -186,7 +186,7 @@ progress,DTR,state,Bihar,52389,52325,54173,103.4
 progress,DTR,state,Chhattisgarh,19910,19545,11736,58.95
 progress,DTR,state,Goa,459,459,433,94.34
 progress,DTR,state,Gujarat,31555,29040,14345,45.46
-progress,DTR,state,Haryana,7849,7290,3265,41.6
+progress,DTR,state,Haryana,7849,7290,3298,42.02
 progress,DTR,state,Himachal Pradesh,10163,10159,1003,9.88
 progress,DTR,state,Jammu and Kashmir,21144,19777,9178,43.41
 progress,DTR,state,Jharkhand,5395,5395,4726,87.6
@@ -208,7 +208,7 @@ progress,DTR,state,Tripura,1067,989,943,88.38
 progress,DTR,state,Uttar Pradesh,27840,19393,10622,38.16
 progress,DTR,state,Uttarakhand,422,404,230,54.5
 progress,DTR,state,West Bengal,1437,917,477,33.19
-progress,DTR,india,India,591825.96,557449.85,234328.4,39.59
+progress,DTR,india,India,591825.96,557449.85,234361.4,39.6
 progress,DTR,bihar_discom,NBPDCL,25570,25562,26259,102.69
 progress,DTR,bihar_discom,SBPDCL,26819,26763,27914,104.08
 progress,SUB,state,Andaman and Nicobar Islands,2,2,0,0
@@ -236,7 +236,7 @@ physical,sm,state,Andhra Pradesh,,,,79.33
 physical,sm,state,Arunachal Pradesh,,,,36.78
 physical,sm,state,Assam,,,,93.33
 physical,sm,state,Bihar,,,,91.31
-physical,sm,state,Chhattisgarh,,,,75.02
+physical,sm,state,Chhattisgarh,,,,75.29
 physical,sm,state,Delhi,,,,0
 physical,sm,state,Goa,,,,6.95
 physical,sm,state,Gujarat,,,,37.71
@@ -249,12 +249,12 @@ physical,sm,state,Kerala,,,,1.7
 physical,sm,state,Madhya Pradesh,,,,32.01
 physical,sm,state,Maharashtra,,,,63.76
 physical,sm,state,Manipur,,,,47.52
-physical,sm,state,Meghalaya,,,,0.28
+physical,sm,state,Meghalaya,,,,0.34
 physical,sm,state,Mizoram,,,,29.76
 physical,sm,state,Nagaland,,,,19.67
 physical,sm,state,Puducherry,,,,58.05
 physical,sm,state,Punjab,,,,0.54
-physical,sm,state,Rajasthan,,,,38.72
+physical,sm,state,Rajasthan,,,,38.89
 physical,sm,state,Sikkim,,,,79.69
 physical,sm,state,Tamil Nadu,,,,0.03
 physical,sm,state,Tripura,,,,74.58
@@ -264,15 +264,15 @@ physical,sm,state,West Bengal,,,,4.07
 physical,sm,bihar_discom,NBPDCL,,,,88.44
 physical,sm,bihar_discom,SBPDCL,,,,93.68
 physical,ls,state,Andaman and Nicobar Islands,,,,0
-physical,ls,state,Andhra Pradesh,,,,53.7
+physical,ls,state,Andhra Pradesh,,,,53.77
 physical,ls,state,Arunachal Pradesh,,,,44.87
-physical,ls,state,Assam,,,,66.39
+physical,ls,state,Assam,,,,64.86
 physical,ls,state,Bihar,,,,58.8
 physical,ls,state,Chhattisgarh,,,,61.72
 physical,ls,state,Delhi,,,,9.93
 physical,ls,state,Goa,,,,89.68
 physical,ls,state,Gujarat,,,,56.14
-physical,ls,state,Haryana,,,,25.85
+physical,ls,state,Haryana,,,,25.93
 physical,ls,state,Himachal Pradesh,,,,10.27
 physical,ls,state,Jammu and Kashmir,,,,54.14
 physical,ls,state,Jharkhand,,,,66.6
@@ -293,7 +293,7 @@ physical,ls,state,Tamil Nadu,,,,21.86
 physical,ls,state,Telangana,,,,5.64
 physical,ls,state,Tripura,,,,60.29
 physical,ls,state,Uttar Pradesh,,,,49.23
-physical,ls,state,Uttarakhand,,,,40.99
+physical,ls,state,Uttarakhand,,,,41.01
 physical,ls,state,West Bengal,,,,68.58
 physical,ls,bihar_discom,NBPDCL,,,,57.66
 physical,ls,bihar_discom,SBPDCL,,,,59.76
