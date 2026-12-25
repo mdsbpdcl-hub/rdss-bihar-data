@@ -127,19 +127,19 @@ progress,LT,state,Karnataka,287.27,142.91,176,61.27
 progress,LT,state,Kerala,11131.99,11117.51,3065.72,27.54
 progress,LT,state,Ladakh,1069.5,1069.5,374.3,35
 progress,LT,state,Madhya Pradesh,39743.09,39271.76,30294.2,76.23
-progress,LT,state,Maharashtra,53805.98,53109.09,40420.72,75.12
-progress,LT,state,Manipur,3912.78,3912.78,885.94,22.64
-progress,LT,state,Meghalaya,6283.37,3622.86,1866.15,29.7
+progress,LT,state,Maharashtra,53805.98,53109.1,40420.72,75.12
+progress,LT,state,Manipur,3912.77,3912.77,885.94,22.64
+progress,LT,state,Meghalaya,6283.36,3622.86,1866.15,29.7
 progress,LT,state,Mizoram,913.8,601.38,505.94,55.37
-progress,LT,state,Nagaland,1468.89,1468.89,415.88,28.31
+progress,LT,state,Nagaland,1468.88,1468.88,415.88,28.31
 progress,LT,state,Puducherry,245.84,255,24.1,9.81
 progress,LT,state,Punjab,7988.61,6514.27,577.33,7.23
 progress,LT,state,Rajasthan,129302.93,92070.34,32643.71,25.25
 progress,LT,state,Sikkim,1159.15,1159.15,395.07,34.08
-progress,LT,state,Tamil Nadu,19577.45,19577.49,572.33,2.92
+progress,LT,state,Tamil Nadu,19577.46,19577.5,572.33,2.92
 progress,LT,state,Tripura,9202.63,7619.41,7582.02,82.39
 progress,LT,state,Uttar Pradesh,182494.48,174054,146292.84,80.16
-progress,LT,state,Uttarakhand,9207.36,9173.82,4245.86,46.11
+progress,LT,state,Uttarakhand,9207.37,9173.82,4245.86,46.11
 progress,LT,state,West Bengal,132919.1,132919,92978.34,69.95
 progress,LT,india,India,923099.19,858559.25,564528.74,61.16
 progress,LT,bihar_discom,NBPDCL,34735.42,34732.72,37967.76,109.31
@@ -163,17 +163,17 @@ progress,HT,state,Ladakh,1472.48,1463.48,53,3.6
 progress,HT,state,Madhya Pradesh,71229.25,69169.23,40309.08,56.59
 progress,HT,state,Maharashtra,96964.92,95252.21,39400.19,40.63
 progress,HT,state,Manipur,1521.55,1521.55,107.92,7.09
-progress,HT,state,Meghalaya,5169.88,4399.02,411.24,7.95
+progress,HT,state,Meghalaya,5169.89,4399.02,411.25,7.95
 progress,HT,state,Mizoram,449.49,127.13,116.63,25.95
 progress,HT,state,Nagaland,2179.69,2179.69,614.7,28.2
 progress,HT,state,Puducherry,214.03,192.09,0,0
-progress,HT,state,Punjab,20913.9,17233.41,1470.09,7.03
+progress,HT,state,Punjab,20913.91,17233.41,1470.09,7.03
 progress,HT,state,Rajasthan,242991.8,213218.41,47144.06,19.4
-progress,HT,state,Sikkim,1720.01,1720.01,211.48,12.3
-progress,HT,state,Tamil Nadu,46179.26,46179.22,2913.31,6.31
-progress,HT,state,Tripura,1300.24,1130.03,832.77,64.05
+progress,HT,state,Sikkim,1720.02,1720.02,211.48,12.3
+progress,HT,state,Tamil Nadu,46179.25,46179.22,2913.31,6.31
+progress,HT,state,Tripura,1300.23,1130.03,832.77,64.05
 progress,HT,state,Uttar Pradesh,91150.05,88454,69739.08,76.51
-progress,HT,state,Uttarakhand,6569.01,6552.89,3058.23,46.56
+progress,HT,state,Uttarakhand,6569,6552.89,3058.23,46.56
 progress,HT,state,West Bengal,6876.63,5183.45,1906.11,27.72
 progress,HT,india,India,806472.12,763500.44,326781.82,40.52
 progress,HT,bihar_discom,NBPDCL,23634.88,23783.7,16536.68,69.97
